@@ -1,0 +1,32 @@
+fun main() {
+
+    println("Bem-vindo ao Simulador de Animal de Estimação Virtual!")
+    println("Digite o nome do seu animal de estimação:")
+    val nomePet = readln() ?: "Baltazar Guilherme Tenório"
+    val pet = BichinhoVirtual(nomePet)
+
+    while (true) {
+        println("\nEscolha uma ação:")
+        println("1. Alimentar $nomePet")
+        println("2. Brincar com $nomePet")
+        println("3. Descansar $nomePet")
+        println("4. Verificar o status de $nomePet")
+        println("5. Sair")
+
+        val escolha = readln().toInt() ?: continue
+
+        when (escolha) {
+            1 -> pet.alimentar()
+            2 -> pet.brincar()
+            3 -> pet.descansar()
+            4 -> pet.verificarStatus()
+            5 -> {
+                println("Saindo do Simulador de Animal de Estimação Virtual. Adeus!")
+                return
+            }
+            else -> println("Escolha inválida. Tente novamente.")
+        }
+
+        pet.passarTempo() // Simula o tempo que passa após cada ação
+    }
+}
