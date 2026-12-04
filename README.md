@@ -1,6 +1,6 @@
+<img width="3600" height="1792" alt="capa (4)" src="https://github.com/user-attachments/assets/9d6cadaf-bddb-48bd-b1d3-dd32ab560649" />
 <img width="2800" height="1796" alt="regras-do-jogo" src="https://github.com/user-attachments/assets/df3f208e-9bae-4e84-8038-14bb496f1df7" />
-﻿<img width="3600" height="1792" alt="capa (4)" src="https://github.com/user-attachments/assets/9d6cadaf-bddb-48bd-b1d3-dd32ab560649" />
-
+﻿
 ```markdown
 # Uma Nova Geração 🐾
 
