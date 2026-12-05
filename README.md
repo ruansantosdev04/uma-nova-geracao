@@ -1,12 +1,8 @@
-<img width="3600" height="1792" alt="capa (4)" src="https://github.com/user-attachments/assets/9d6cadaf-bddb-48bd-b1d3-dd32ab560649" />
-<img width="2800" height="1796" alt="regras-do-jogo" src="https://github.com/user-attachments/assets/df3f208e-9bae-4e84-8038-14bb496f1df7" />
-﻿
-```markdown
 # Uma Nova Geração 🐾
 
 Simulador de bichinho virtual que roda no terminal, feito em **Kotlin**. Você dá um nome ao seu pet e precisa cuidar dele: alimentar, brincar e deixar descansar. O objetivo é que ele chegue aos 50 anos sem morrer de fome, de tristeza ou de cansaço.
 
-![Capa](./docs/capa.png)
+![Capa](https://github.com/user-attachments/assets/9d6cadaf-bddb-48bd-b1d3-dd32ab560649)
 
 ## 🎮 Como jogar
 
@@ -25,7 +21,7 @@ Depois de cada ação, o tempo passa: fome +3, felicidade −3, cansaço +1 e id
 - 🏆 **Vitória:** o pet chega aos 50 anos.
 - 💀 **Derrota:** a felicidade chega a 0, a fome chega a 100 ou o cansaço chega a 100.
 
-![Regras do jogo](./docs/regras-do-jogo.png)
+![Regras do jogo](https://github.com/user-attachments/assets/df3f208e-9bae-4e84-8038-14bb496f1df7)
 
 ## 🛠️ Tecnologias
 
@@ -42,37 +38,8 @@ Abra o projeto no IntelliJ IDEA e execute a função `main` em `src/main/kotlin/
     src/main/kotlin/
     ├── Main.kt              # menu e laço principal do jogo
     └── BichinhoVirtual.kt   # classe com o estado e as ações do pet
-```
 
----
-
-**Uma Nova Geração — Bichinho virtual em Kotlin**
-
-Jogo de terminal em que o jogador cuida de um animal de estimação virtual até ele completar 50 anos. Modelei o pet como uma classe Kotlin (`BichinhoVirtual`) com quatro atributos de estado (fome, felicidade, cansaço e idade) e métodos para cada ação. O programa principal roda um laço de jogo com menu interativo, lê a entrada com `readln()` e usa `when` para escolher a ação. A cada rodada, o método `passarTempo()` atualiza os atributos e verifica as condições de vitória e derrota. O projeto usa Gradle e foi desenvolvido no IntelliJ IDEA.
-
-**Stack:** Kotlin · Gradle · JVM · Orientação a Objetos
-
----
-
-Lembra do Tamagotchi? 🐣 Fiz a minha versão em Kotlin!
-
-"Uma Nova Geração" é um bichinho virtual que roda no terminal. Você escolhe o nome do pet e precisa equilibrar fome, felicidade e cansaço até ele completar 50 anos. Se descuidar, ele morre de fome, de tristeza ou de fadiga.
-
-O que pratiquei:
-✅ Classes, atributos e métodos em Kotlin
-✅ Laço de jogo com menu interativo
-✅ Leitura de entrada com readln() e decisões com when
-✅ Regras de vitória e derrota
-
-Código no GitHub: github.com/ruansantosdev04/uma-nova-geracao
-
-#Kotlin #ProgramacaoOrientadaAObjetos #JVM #Estudos #DesenvolvimentoDeSoftware
-
----
-
-Bichinho virtual de terminal em Kotlin: cuide da fome, da felicidade e do cansaço do pet até ele chegar aos 50 anos.
-
----
+## 💬 Sobre o projeto
 
 Esse projeto é basicamente um Tamagotchi de terminal. Quando o programa começa, você dá um nome para o seu bichinho e, a partir daí, tem que cuidar dele: dar comida, brincar e deixar descansar. O desafio é manter tudo equilibrado, porque cada escolha tem um preço. Brincar deixa o pet mais feliz, mas também mais cansado. E o tempo passa a cada rodada: ele fica com mais fome e um pouco menos feliz, mesmo que você não faça nada.
 
